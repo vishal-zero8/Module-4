@@ -11,8 +11,21 @@ To write a Python program that handles an **IndexError** when trying to access a
 3. Print the result based on whether the index access succeeds or fails.
 
 ## 🧾 Program
-Add code here
+~~~ Python
+list1 = [10, 20, 30]
+
+try:
+    value = list1[5]
+except IndexError:
+    print("You're out of list range")
+else:
+    print(f"Accessed element: {value}")
+~~~
 
 ## Output
+~~~ Test
+You're out of list range
+~~~
 
 ## Result
+try-except block use panni Python list-la varra IndexError-ah success-ah handle pannirukkom. List-oda range-ah thaandi element-ah access panna try pannumbodhu, program crash aagadhukku badhila "You're out of list range" nu custom message print aagudhu.
