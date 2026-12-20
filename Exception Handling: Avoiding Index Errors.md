@@ -28,4 +28,4 @@ You're out of list range
 ~~~
 
 ## Result
-try-except block use panni Python list-la varra IndexError-ah success-ah handle pannirukkom. List-oda range-ah thaandi element-ah access panna try pannumbodhu, program crash aagadhukku badhila "You're out of list range" nu custom message print aagudhu.
+Exception Handling (IndexError): Thus, a Python program to handle an IndexError using a try-except block and display a custom message when accessing an out-of-range list element has been executed successfully.
